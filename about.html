@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.about-section {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  background: linear-gradient(to right, #1a1a1a, #333);
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.about-section h2 {
+  text-align: center;
+  font-size: 36px;
+  color: #FFD700;
+}
+
+.about-section p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #ddd;
+  text-align: justify;
+}
+
+.founder {
+  margin-top: 20px;
+  text-align: right;
+  font-style: italic;
+  color: #ffa500;
+}
+
+/* Report box styling */
+.report-box {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #222;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.report-box h3 {
+  color: #00ffff;
+  text-align: center;
+}
+
+.report-box textarea {
+  width: 100%;
+  height: 120px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  resize: none;
+  background-color: #111;
+  color: #fff;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.report-box button {
+  padding: 10px 20px;
+  background-color: orange;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.report-box button:hover {
+  background-color: #ffb347;
+}
+</style>
+</head>
+<body>
+
+<div class="about-section">
+  <h2>About DOC CHAT</h2>
+  <p>
+    DOC CHAT is an interactive platform designed to help users get information and guidance from expert sources.  
+    Users can chat with specialized virtual doctors or chemists to get instant answers to their queries.  
+    The platform focuses on simplicity, accessibility, and user-friendly interaction to provide a seamless experience for everyone.
+  </p>
+  <div class="founder">
+    Developer & Founder: Wahaj ur Rehman
+  </div>
+</div>
+
+<!-- Report / Message Box -->
+<div class="report-box">
+  <h3>Send a Report / Message</h3>
+  <textarea id="reportMessage" placeholder="Type your report or message here..."></textarea>
+  <button onclick="submitReport()">Submit</button>
+</div>
+
+<script>
+function submitReport() {
+  const message = document.getElementById('reportMessage').value;
+  if(message.trim() === "") {
+    alert("Please write a message before submitting!");
+    return;
+  }
+  // For now, just show an alert. Backend connection can be added later.
+  alert("Thank you! Your report has been submitted:\n\n" + message);
+  
+  // Clear the textarea
+  document.getElementById('reportMessage').value = "";
+}
+</script>
+
+</body>
+</html>
+<!-- Back to Home Button -->
+<div style="text-align:center; margin: 20px 0;">
+  <a href="index.html">
+    <button style="padding:10px 20px; background:rgb(255, 166, 0); color:rgb(0, 0, 0); border:none; border-radius:5px; font-weight:bold; cursor:pointer;">
+      Back to Home
+    </button>
+  </a>
+</div>
